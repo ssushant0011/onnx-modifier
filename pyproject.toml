@@ -8,7 +8,7 @@ authors = [
 ]
 
 dependencies = [
-    "onnx==1.13.0",
+    "onnx==1.17.0",
     "flask==2.2.5",
     "onnx-tool==0.8.1"
 ]
